@@ -77,3 +77,5 @@ student.city = "delhi";
 student.marks = 50;
 delete student.id
 console.log(student);
+
+

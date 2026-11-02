@@ -1,0 +1,190 @@
+:root {
+    --bg: #f2f5f4;
+    --surface: #ffffff;
+    --ink: #1c2b2a;
+    --muted: #6b7a78;
+    --accent: #0f766e;
+    --accent-dark: #0b5953;
+    --sale: #d1344b;
+    --line: #dde5e3;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    padding: 40px 20px 60px;
+}
+
+h1 {
+    text-align: center;
+    font-size: clamp(1.8rem, 4vw, 2.6rem);
+    letter-spacing: -0.5px;
+    margin-bottom: 36px;
+}
+
+.product-cards {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 28px;
+}
+
+/* ---------- Card ---------- */
+.card {
+    position: relative;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: box-shadow 0.25s ease, transform 0.25s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 14px 30px rgba(15, 60, 55, 0.14);
+}
+
+.sale-badge {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    z-index: 2;
+    background: var(--sale);
+    color: #fff;
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 5px 10px;
+    border-radius: 999px;
+}
+
+.heart {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    z-index: 2;
+    width: 36px;
+    height: 36px;
+    display: grid;
+    place-items: center;
+    background: #fff;
+    border-radius: 50%;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    cursor: pointer;
+    font-size: 1rem;
+    transition: transform 0.2s ease;
+}
+
+.heart:hover {
+    transform: scale(1.15);
+}
+
+.image-container {
+    aspect-ratio: 4 / 3;
+    background: #e8eeec;
+    overflow: hidden;
+}
+
+.image-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.card:hover .image-container img {
+    transform: scale(1.06);
+}
+
+/* ---------- Info ---------- */
+.product-info {
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    flex: 1;
+}
+
+.category {
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: var(--accent);
+    text-transform: capitalize;
+}
+
+.product-info h2 {
+    font-size: 1.1rem;
+    line-height: 1.35;
+    text-transform: capitalize;
+}
+
+.rating {
+    color: #f5a623;
+    font-size: 0.9rem;
+}
+
+.rating span {
+    color: var(--muted);
+    margin-left: 4px;
+}
+
+.price {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    margin-top: 2px;
+}
+
+.current-price {
+    font-size: 1.4rem;
+    font-weight: 700;
+}
+
+.old-price {
+    color: var(--muted);
+    text-decoration: line-through;
+    font-size: 0.95rem;
+}
+
+.cart-btn {
+    margin-top: auto;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: var(--accent);
+    color: #fff;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.cart-btn:hover {
+    background: var(--accent-dark);
+}
+
+.cart-btn:active {
+    transform: scale(0.98);
+}
+
+.cart-btn:focus-visible,
+.heart:focus-visible {
+    outline: 3px solid #7cc7bf;
+    outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    * {
+        transition: none !important;
+    }
+}

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Q3 - Interactive FAQ</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 35px; background: #f4f7fb; }
+        main { max-width: 750px; margin: auto; }
+        .faq-item { background: white; margin: 12px 0; padding: 16px; border-radius: 8px; }
+        .question { cursor: pointer; color: #234; }
+        .answer { display: none; padding: 8px 0; }
+        input { padding: 8px; width: min(95%, 350px); }
+    </style>
+</head>
+<body>
+    <main>
+        <header><h1>Frequently Asked Questions</h1><p>Select a question to read its answer.</p></header>
+        <section id="faqList" aria-label="Frequently asked questions">
+            <article class="faq-item"><h2 class="question" tabindex="0">1. What is this website?</h2><div class="answer"><p>It is a learning website with useful resources.</p><label>Your feedback: <input type="text" placeholder="Type your answer"></label></div></article>
+            <article class="faq-item"><h2 class="question" tabindex="0">2. Is registration required?</h2><div class="answer"><p>No, you can browse the public learning content without registration.</p><label>Your feedback: <input type="text" placeholder="Type your answer"></label></div></article>
+            <article class="faq-item"><h2 class="question" tabindex="0">3. Is the content free?</h2><div class="answer"><p>Yes, the sample resources on this page are free to access.</p><label>Your feedback: <input type="text" placeholder="Type your answer"></label></div></article>
+            <article class="faq-item"><h2 class="question" tabindex="0">4. Can I use a mobile phone?</h2><div class="answer"><p>Yes, the page is designed to adjust to different screen sizes.</p><label>Your feedback: <input type="text" placeholder="Type your answer"></label></div></article>
+            <article class="faq-item"><h2 class="question" tabindex="0">5. How can I contact support?</h2><div class="answer"><p>Send your question through the contact section of the website.</p><label>Your feedback: <input type="text" placeholder="Type your answer"></label></div></article>
+        </section>
+    </main>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="Q3_Interactive_FAQ.js"></script>
+</body>
+</html>

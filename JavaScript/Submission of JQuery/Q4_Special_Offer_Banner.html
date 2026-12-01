@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Q4 - Special Offer Banner</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 30px; background: #f7f7f7; }
+        main { max-width: 850px; margin: auto; }
+        .controls { margin: 16px 0; }
+        button { padding: 9px 12px; margin: 4px; cursor: pointer; }
+        .banner { padding: 25px; margin: 12px 0; color: white; border-radius: 10px; }
+        .banner:nth-child(1) { background: #315b8a; }
+        .banner:nth-child(2) { background: #28745b; }
+        .banner:nth-child(3) { background: #9b5935; }
+        .banner:nth-child(4) { background: #694b8d; }
+        .banner:nth-child(5) { background: #53636b; }
+    </style>
+</head>
+<body>
+    <main>
+        <header><h1>Special Offers</h1><p>Use the controls to manage promotional banners.</p></header>
+        <section class="controls" aria-label="Banner controls">
+            <button id="hideBanners">Hide</button>
+            <button id="showBanners">Show</button>
+            <button id="slideUp">Slide Up</button>
+            <button id="slideDown">Slide Down</button>
+            <button id="fadeOut">Fade Out</button>
+            <button id="fadeIn">Fade In</button>
+        </section>
+        <section id="bannerList" aria-label="Promotional banners">
+            <article class="banner"><h2>Offer 1: Summer Sale</h2><p>Save up to 30% on selected items.</p></article>
+            <article class="banner"><h2>Offer 2: Student Deal</h2><p>Extra savings for student customers.</p></article>
+            <article class="banner"><h2>Offer 3: Weekend Special</h2><p>Enjoy limited-time weekend prices.</p></article>
+            <article class="banner"><h2>Offer 4: New Customer Bonus</h2><p>Get a welcome discount on your first order.</p></article>
+            <article class="banner"><h2>Offer 5: Free Delivery</h2><p>Free delivery on qualifying purchases.</p></article>
+        </section>
+    </main>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="Q4_Special_Offer_Banner.js"></script>
+</body>
+</html>

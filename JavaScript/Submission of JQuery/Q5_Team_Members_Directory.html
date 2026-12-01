@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Q5 - Team Members Directory</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 30px; background: #f4f7fb; }
+        main { max-width: 850px; margin: auto; }
+        .controls { margin: 15px 0; }
+        button { padding: 9px 12px; margin: 4px; cursor: pointer; }
+        .department { background: white; padding: 16px; margin: 14px 0; border-radius: 10px; }
+        .member { padding: 10px; margin: 7px 0; background: #f0f3f7; border-radius: 6px; }
+        .manager { font-weight: bold; cursor: pointer; }
+        .report { margin-left: 28px; }
+        .contact { display: none; color: #315b8a; margin: 5px 0 0; }
+        .highlight { background: #fff0b3 !important; outline: 2px solid #d99a00; }
+        .department.active { background: #e4f2e9; }
+    </style>
+</head>
+<body>
+    <main>
+        <header><h1>Team Members Directory</h1><p>Explore departments, managers, and their direct reports.</p></header>
+        <section class="controls" aria-label="Directory controls">
+            <button id="randomEmployee">Select Random Employee</button>
+            <button id="toggleTeam">Collapse Team</button>
+        </section>
+        <section id="team">
+            <section class="department">
+                <h2 class="department-title">Development Department</h2>
+                <div class="member manager">
+                    <p class="member-name">Aarav - Manager</p><p class="contact">Email: aarav@example.com</p>
+                    <div class="reports">
+                        <div class="member report"><p class="member-name">Diya - Developer</p><p class="contact">Email: diya@example.com</p></div>
+                        <div class="member report"><p class="member-name">Kabir - Developer</p><p class="contact">Email: kabir@example.com</p></div>
+                    </div>
+                </div>
+            </section>
+            <section class="department">
+                <h2 class="department-title">Design Department</h2>
+                <div class="member manager">
+                    <p class="member-name">Meera - Manager</p><p class="contact">Email: meera@example.com</p>
+                    <div class="reports">
+                        <div class="member report"><p class="member-name">Ishaan - Designer</p><p class="contact">Email: ishaan@example.com</p></div>
+                        <div class="member report"><p class="member-name">Anaya - Designer</p><p class="contact">Email: anaya@example.com</p></div>
+                    </div>
+                </div>
+            </section>
+        </section>
+    </main>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="Q5_Team_Members_Directory.js"></script>
+</body>
+</html>
